@@ -1,4 +1,4 @@
-# MatchLens 🏏 — Sports Match Summarizer (Prototype 02)
+# MatchLens 🏏 — Sports Match Summarizer 
 
 Detects **sixes, fours, wickets, fifties and centuries** in a cricket clip by analysing
 the **commentary** *and* the **crowd's reaction**, then builds a timestamped match report.
