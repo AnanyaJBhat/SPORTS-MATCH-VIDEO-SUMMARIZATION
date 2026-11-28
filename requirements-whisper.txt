@@ -1,0 +1,2 @@
+# Strongly recommended: offline, noise-robust speech recognition (big boost for six detection)
+faster-whisper
